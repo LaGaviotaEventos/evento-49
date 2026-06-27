@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="Imagenes/icon-la-gaviota.png" type="image/x-icon" />
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Alata&family=Manrope:wght@200..800&display=swap" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @font-face {
+            font-family: 'lovelo';
+            src: url('./fonts/Lovelo Black.otf') format('truetype');
+            font-weight: normal;
+            font-style: normal;
+        }
+
+        .font-lovelo {
+            font-family: 'lovelo', sans-serif;
+        }
+        @font-face {
+            font-family: 'general';
+            src: url('./fonts/GeneralSans-Variable.ttf') format('truetype');
+            font-weight: normal;
+            font-style: normal;
+        }
+
+        .font-general {
+            font-family: 'general', sans-serif;
+        }
+    </style>
+    <title>La Gaviota Eventos</title>
+</head>
+<body class="bg-[#ede6d5] text-[#3E2C1C] min-h-screen p-4">
+
+    <div class="max-w-2xl mx-auto grid gap-6 bg-[#ede6d5]">
+
+        <!-- Header -->
+        <header class="flex flex-col items-center gap-4">
+        <div class="w-full bg-[#ede6d5] border border-[#3E2C1C] rounded-xl shadow p-4 text-center">
+            <h1 class="text-3xl font-lovelo">La Gaviota</h1>
+        </div>
+        <div class="grid grid-cols-2 gap-4 w-full">
+            <h2 class="text-xl font-general bg-[#ede6d5] border border-[#3E2C1C] rounded-xl shadow py-2 text-center">Natalio</h2>
+            <p class="text-xl font-general bg-[#ede6d5] border border-[#3E2C1C] rounded-xl shadow py-2 text-center">25 de Julio</p>
+        </div>
+        </header>
+
+        <!-- Main -->
+        <main class="bg-[#ede6d5] border border-[#3E2C1C] rounded-xl shadow p-4 w-full">
+        <ul class="space-y-6">
+            <!-- Repetir por categoría -->
+            <li>
+            <h2 class="text-xl font-lovelo text-center border-b border-[#3E2C1C] pb-2 mb-2">Recepción</h2>
+            <ul class="space-y-1">
+                <li class="font-semibold">Papas Rústicas</li>
+                <li class="pl-4">Criolla</li>
+                <li class="pl-4">Provenzal</li>
+                <li class="font-semibold">Albondigas y Chorizo a la pomarola</li>
+                <li class="font-semibold">Jardín de mar</li>
+                <li class="pl-4">Rabas, Langostinos, Calamaretis, Cornalitos, Soufflé de pescados, Escabeche0</li>
+            </ul>
+            </li>
+            <li>
+            <h2 class="text-xl font-lovelo text-center border-b border-[#3E2C1C] pb-2 mb-2">Plato Principal</h2>
+            <ul class="space-y-1">
+                <li class="font-semibold">Ternera al Malbec Acompañado con panes saborizados</li>
+                <li class="font-semibold">Wok de Vegetales (opción vegetariano)</li>
+                <li class="font-semibold">Ensaladas</li>
+                <li class="pl-4">Mixta</li>
+                <li class="pl-4">Rucula y parmesano</li>
+                <li class="pl-4">Cesar</li>
+                <li class="font-semibold">Salsas</li>
+                <li class="pl-4">Criolla</li>
+                <li class="pl-4">Mostaza y Miel</li>
+                <li class="pl-4">Mayonesa y aceitunas negras</li>
+                <li class="pl-4">Barbacoa</li>
+            </ul>
+            </li>
+            <li>
+            <h2 class="text-xl font-lovelo text-center border-b border-[#3E2C1C] pb-2 mb-2">Bebidas</h2>
+            <ul class="space-y-1">
+                <li class="font-semibold">Agua con gas y sin gas</li>
+                <li class="font-semibold">Gaseosa línea Coca Cola</li>
+                <li class="font-semibold">Limonada con Menta y Jengibre</li>
+                <li class="font-semibold">Cerveza Stela Artois</li>
+                <li class="font-semibold">Vino blanco y tinto</li>
+            </ul>
+            </li>
+            <li>
+            <h2 class="text-xl font-lovelo text-center border-b border-[#3E2C1C] pb-2 mb-2">Barra de Tragos Libre</h2>
+            <ul class="space-y-1">
+                <li class="font-semibold">Gin Tonic</li>
+                <li class="font-semibold">Fernet</li>
+                <li class="font-semibold">Aperol</li>
+                <li class="font-semibold">Campari</li>
+                <li class="font-semibold">Camparo</li>
+            </ul>
+            </li>
+            <li>
+            <h2 class="text-xl font-lovelo text-center border-b border-[#3E2C1C] pb-2 mb-2">Servicios</h2>
+            <ul class="space-y-1">
+                <li class="font-semibold">Armado de salón</li>
+                <li class="font-semibold">Mozos, Camareras, Servicio Gastronómico</li>
+                <li class="font-semibold">Estacionamiento privado</li>
+            </ul>
+            </li>
+        </ul>
+        </main>
+
+        <!-- Footer -->
+        <footer class="bg-[#ede6d5] border border-[#3E2C1C] rounded-xl shadow py-4 text-center w-full">
+            <h2 class="text-lg font-general">De 21:00hs a 02:00hs <br /> Valor por Persona 75.000</h2>
+        </footer>
+
+    </div>
+
+</body>
+</html>
+
+
